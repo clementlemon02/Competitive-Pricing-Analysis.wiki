@@ -1,5 +1,7 @@
 # Welcome to the Competitive-Pricing-Analysis wiki!
 
+# Project Objectives
+
 ## Project Background and Overview
 
 We are a group of Data Science and Analytics students from NUS working on optimizing entertainment and attraction prices. We will focus on price optimization for SkyHelix, Singapore's highest open-air panoramic ride. This wiki page is divided into two main sessions: the dashboard and the model. 
