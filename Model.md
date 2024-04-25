@@ -1,8 +1,11 @@
 # Rationale for using a Mesa Model
+- what is mesa, examples of its usage
+- how we use mesa (agents are diff demographics with different attributes)
 
 
-
-
+# Steps to get optimized ticket price
+- utility function
+- optimize ticket price function
 
 
 # Model Simulation
