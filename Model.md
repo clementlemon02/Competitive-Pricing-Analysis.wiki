@@ -4,7 +4,6 @@ Mesa, an [Agent-Based Modeling Framework](https://citeseerx.ist.psu.edu/document
 
 One example is the [boltzmann_wealth_model](https://github.com/projectmesa/mesa-examples/tree/main/examples/boltzmann_wealth_model) which illustrates using a simple example, how this framework functions.
 
-
 # How this model was used
 
 In our context of pricing optimization, we aim to find the optimal ticket price that maximizes revenue.
@@ -12,15 +11,21 @@ In our context of pricing optimization, we aim to find the optimal ticket price 
 - Agents: Visitors to these attractions, further segmented into students, adults, and seniors
 
 - Agents' attributes:
-1. Accessibility: How convenient is it for the agent to visit the attraction (mobility)
+1. Accessibility: How convenient is it for the agent to visit the attraction, in terms of their mobility
 2. Leisure Time: How much free time can the agent spare to visit the attraction
 3. Max Price: What is the maximum price the agent is willing to pay for a ticket
 4. Expected Satisfaction: What is the level of satisfaction an agent can expect to get if he visits the attraction
 5. Price Sensitivity: How influential are price changes on the agent's decision to purchase the ticket (similar to [Price Elasticity of Demand](https://www.investopedia.com/terms/p/priceelasticity.asp))
 6. Word-of-mouth: How influential is word-of-mouth on the agent's decision to purchase the ticket
 
+For each agent, we simulated their preferences using the above attributes as well as some assumptions, including:
+
+- Students are generally more price sensitive
+- Adults are assumed to have less leisure time
+- Seniors typically have a higher chance of having mobility issues
 
 ## Steps to get optimized ticket price
+
 - utility function
 - optimize ticket price function
 
