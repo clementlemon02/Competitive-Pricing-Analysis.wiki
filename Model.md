@@ -1,3 +1,10 @@
+# Rationale for using a Mesa Model
+
+
+
+
+
+
 # Model Simulation
 
 Our model simulation accepts two user-defined inputs:
