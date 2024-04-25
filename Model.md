@@ -7,6 +7,9 @@ One example to illustrate how this framework operates is the [boltzmann_wealth_m
 
 - how we use mesa (agents are diff demographics with different attributes):
 
+In our context of pricing optimization, we aim to find the optimal ticket price that maximizes revenue.
+- Environment: Market for tourist attractions in Singapore
+- Agents: Visitors to these attractions, further segmented into students, adults, and seniors
 
 
 # Steps to get optimized ticket price
@@ -42,4 +45,4 @@ Following the grid display is a summary of the following
 and a list of competitor pricing references.
 
 # Testing and Evaluation
-- Comprehensive testing plan executed with thorough evaluation of results
+- Rubrics: Comprehensive testing plan executed with thorough evaluation of results
