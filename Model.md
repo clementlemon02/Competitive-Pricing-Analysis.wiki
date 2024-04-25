@@ -2,17 +2,25 @@
 
 Mesa, an [Agent-Based Modeling Framework](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=25e969b8cf94d925afc38f6cc678cf22cc523f52) is a powerful tool used in various industries to create simulations of real-world scenarios to predict how agents respond when placed in a specific environment bounded by rules. An agent can be represented by an individual, specific groups of people, or even organizations, that all respond differently when placed in the same environment.
 
-One example to illustrate how this framework operates is the [boltzmann_wealth_model](https://github.com/projectmesa/mesa-examples/tree/main/examples/boltzmann_wealth_model)
+One example is the [boltzmann_wealth_model](https://github.com/projectmesa/mesa-examples/tree/main/examples/boltzmann_wealth_model) which illustrates using a simple example, how this framework functions.
 
 
-- how we use mesa (agents are diff demographics with different attributes):
+# How this model was used
 
 In our context of pricing optimization, we aim to find the optimal ticket price that maximizes revenue.
 - Environment: Market for tourist attractions in Singapore
 - Agents: Visitors to these attractions, further segmented into students, adults, and seniors
 
+- Agents' attributes:
+1. Accessibility: How convenient is it for the agent to visit the attraction (mobility)
+2. Leisure Time: How much free time can the agent spare to visit the attraction
+3. Max Price: What is the maximum price the agent is willing to pay for a ticket
+4. Expected Satisfaction: What is the level of satisfaction an agent can expect to get if he visits the attraction
+5. Price Sensitivity: How influential are price changes on the agent's decision to purchase the ticket (similar to [Price Elasticity of Demand](https://www.investopedia.com/terms/p/priceelasticity.asp))
+6. Word-of-mouth: How influential is word-of-mouth on the agent's decision to purchase the ticket
 
-# Steps to get optimized ticket price
+
+## Steps to get optimized ticket price
 - utility function
 - optimize ticket price function
 
