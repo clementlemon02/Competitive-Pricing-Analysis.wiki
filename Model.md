@@ -2,9 +2,9 @@
 
 Mesa, an [Agent-Based Modeling Framework](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=25e969b8cf94d925afc38f6cc678cf22cc523f52) is a powerful tool used in various industries to create simulations of real-world scenarios to predict how agents respond when placed in a specific environment bounded by rules. An agent can be represented by an individual, specific groups of people, or even organizations, that all respond differently when placed in the same environment.
 
-One example is the [boltzmann_wealth_model](https://github.com/projectmesa/mesa-examples/tree/main/examples/boltzmann_wealth_model) which illustrates using a simple example, how this framework functions.
+One example is the [boltzmann_wealth_model](https://github.com/projectmesa/mesa-examples/tree/main/examples/boltzmann_wealth_model) which illustrates using a simple example of agents exchanging wealth, how this framework functions. All agents start with the same amount of money. Every step, each agent with one unit of money or more gives one unit of wealth to another random agent. As the model runs, the distribution of wealth among agents goes from being perfectly uniform (all agents have the same starting wealth), to highly skewed -- a small number have high wealth, more have none at all.
 
-# How this model was used
+# How we used Mesa
 
 In our context of pricing optimization, we aim to find the optimal ticket price that maximizes revenue.
 - Environment: Market for tourist attractions in Singapore
@@ -18,7 +18,7 @@ In our context of pricing optimization, we aim to find the optimal ticket price 
 5. Price Sensitivity: How influential are price changes on the agent's decision to purchase the ticket (similar to [Price Elasticity of Demand](https://www.investopedia.com/terms/p/priceelasticity.asp))
 6. Word-of-mouth: How influential is word-of-mouth on the agent's decision to purchase the ticket
 
-For each agent, we simulated their preferences using the above attributes as well as some assumptions, including:
+For each agent, we simulated their preferences using the above attributes as well as some assumptions, including but not limited to:
 
 - Students are generally more price sensitive
 - Adults are assumed to have less leisure time
