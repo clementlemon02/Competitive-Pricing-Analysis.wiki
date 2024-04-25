@@ -31,6 +31,7 @@ For each agent, we simulated their preferences using the above attributes as wel
 We defined a function `calculate_utility` which uses the value of each agent's attributes to determine whether the agent will purchase the ticket. This function also took into account the competitor prices, when evaluating the impact of the agent's price sensitivity.
 
 - optimize ticket price function:
+
 Additionally, the `optimize_ticket_price` function ensures that ticket prices remain competitive in the market by considering competitor prices.
 
 
