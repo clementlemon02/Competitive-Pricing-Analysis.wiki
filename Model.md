@@ -1,5 +1,7 @@
 # Rationale for using a Mesa Model
 - what is mesa, examples of its usage
+The Mesa Agent Simulation Model is a powerful tool used in various industries to create simulations of real-world scenarios to predict how agents respond when placed in a specific environment bounded by rules. An agent can be represented by an individual, specific groups of people, or even organizations, that all respond differently when placed in the same environment. Rules are defined to govern the way agents react to changes in the environment.
+
 - how we use mesa (agents are diff demographics with different attributes)
 
 
