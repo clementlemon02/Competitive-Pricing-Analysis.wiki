@@ -23,3 +23,12 @@ The first component is monthly ridership data from November 2021 to February 202
 The dataset also includes hourly ridership data. While this data is not directly applicable to the current pricing optimization project because MFLG does not use dynamic pricing, it still holds value. This data captures visitor footfall throughout the day at a granular level, providing insights into visitor behavior patterns. This information can be used to optimize operational schedules, staffing levels, and resource allocation.
 
 In addition to ridership data, the dataset also includes information on the top nationalities of visitors. This demographic data provides insights into the makeup of MFLG's visitors by identifying the predominant nationalities. Understanding visitor demographics is crucial for tailoring services and marketing efforts to better meet the needs of visitors.
+
+
+## Revenue
+
+The revenue data utilized in this analysis was obtained from MFLG staff, covering the timeframe from November 2021 to February 2024. It is categorized into two main segments: B2C (Business-to-Consumer) and OTC (Over-the-Counter) sales. This dataset holds significant importance as it serves as a crucial indicator of the performance and profitability of specific goods or services, in this context the SkyHelix attraction.
+
+Analyzing this dataset provides valuable insights into revenue trends over time, allowing for the identification of peak and off-peak sales periods. This understanding of revenue patterns assists MFLG in setting financial goals and making informed decisions regarding resource allocation across various attractions.
+
+By leveraging revenue data, MFLG can strategize effectively, optimize resource allocation, and capitalize on peak sales periods to maximize profitability. This comprehensive analysis of revenue trends aids in enhancing financial planning and guiding strategic initiatives within the organization.
