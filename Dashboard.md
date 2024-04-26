@@ -8,7 +8,7 @@ The project utilizes Python Dash, a web application framework, to develop an int
 
 ### Monthly Ridership
 
-I chose a line graph to show the monthly average ridership over time for its clarity and precision in presenting historical data. By including a dropdown feature, users can select multiple years within one graph, enhancing clarity. The solid line represents the average ridership, while dotted lines in various colors show data for individual years, allowing direct comparison and trend identification.
+We chose a line graph to show the monthly average ridership over time for its clarity and precision in presenting historical data. By including a dropdown feature, users can select multiple years within one graph, enhancing clarity. The solid line represents the average ridership, while dotted lines in various colors show data for individual years, allowing direct comparison and trend identification.
 
 ### Hourly Ridership
 
