@@ -4,7 +4,7 @@ We are a group of Data Science and Analytics students from NUS working on optimi
 
 In the dashboard session, we outline the platform and features of our product. We also offer visualizations of product-specific data, which include occupancy rate and product revenue, as well as factors that impact product performance, like competitor prices and tourism information.
 
-In the model session, we introduce the type of model we used, its parameters and how the model generates the optimal ticket price.
+In the model session, we introduce the type of model we used and its parameters. We also explore how the model generates the optimal ticket prices, .
 
 On the model visualization page, we will offer business stakeholders the ability to project ticket sales and revenue while adjusting for the number of visitors and experimenting with different prices. The model will also suggest optimal pricing to increase product sales and revenue, helping businesses make data-driven decisions on product pricing.
 
