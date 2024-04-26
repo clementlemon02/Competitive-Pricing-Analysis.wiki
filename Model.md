@@ -28,11 +28,11 @@ For each agent, we simulated their preferences using the above attributes as wel
 
 - `calculate_utility` function:
 
-We defined a function `calculate_utility` which uses the value of each agent's attributes to determine whether the agent will purchase the ticket. This function also took into account the competitor prices, together with the agent's price sensitivity.
+This function uses the value of each agent's attributes to determine whether the agent will purchase the ticket. This function also took into account the competitor prices, together with the agent's price sensitivity.
 
 - `optimize_ticket_price` function:
 
-Additionally, the `optimize_ticket_price` function ensures that ticket prices remain competitive in the market by considering competitor prices and adjusting accordingly to find the optimal ticket price.
+Additionally, this function ensures that ticket prices remain competitive in the market by considering competitor prices and adjusting accordingly to find the optimal ticket price.
 
 
 # Model Simulation
@@ -48,7 +48,7 @@ The result is a dynamic grid model, showing the decision-making process of indiv
 
 The grid starts all red in step 0, showing no purchases initially, and gradually shows the convergence of agents' decisions over iterations.
 
-Following the grid display is a summary of the following
+Following the grid display is a summary of the following:
 
 - Optimized Ticket Price
 - Expected Passengers
