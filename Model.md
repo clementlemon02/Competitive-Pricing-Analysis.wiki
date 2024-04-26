@@ -44,13 +44,9 @@ Our model simulation accepts two user-defined inputs:
 
 Execute the model using a HTTP request to the API by clicking the "Run Simulation" button.
 
-![Screenshot_6.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/01e4b904-e1a5-4edd-b48a-dee1528bdeda/cb202a38-c074-43e0-b2ca-71371efcc5a7/Screenshot_6.jpg)
-
 The result is a dynamic grid model, showing the decision-making process of individual agents (representing potential customers) over several iterations (typically 10). Each iteration evaluates a different price point, with colors indicating whether agents purchase tickets at that price (green) or not (red). Hovering over grid points reveals details like the agent's purchase status. 
 
 The grid starts all red in step 0, showing no purchases initially, and gradually shows the convergence of agents' decisions over iterations.
-
-![Screenshot_8.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/01e4b904-e1a5-4edd-b48a-dee1528bdeda/67b2c4ea-d16f-48ef-8338-45c1e79850ad/Screenshot_8.jpg)
 
 Following the grid display is a summary of the following
 
