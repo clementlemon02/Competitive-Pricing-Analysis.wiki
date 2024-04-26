@@ -14,4 +14,4 @@ Mount Faber Leisure Group is a Singapore-based company that focuses on developin
 
 # Target Audience
 
-The target audience for the project includes MFLG staff responsible for pricing decisions and strategic planning. The project delivers a comprehensive dashboard equipped with data visualizations and pricing simulation tools to facilitate informed decision-making and insights into the tourism market.
+The target audience for the project includes strategy team, pricing team, marketing team and finance team of any organisation. The project delivers a comprehensive dashboard equipped with data visualizations and pricing simulation tools to facilitate informed decision-making and insights into the tourism market.
