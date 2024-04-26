@@ -26,11 +26,11 @@ For each agent, we simulated their preferences using the above attributes as wel
 
 ## Steps to get optimized ticket price
 
-- `calculate_utility` function:
+### `calculate_utility` function:
 
 This function uses the value of each agent's attributes to determine whether the agent will purchase the ticket. This function also took into account the competitor prices, together with the agent's price sensitivity.
 
-- `optimize_ticket_price` function:
+### `optimize_ticket_price` function:
 
 Additionally, this function ensures that ticket prices remain competitive in the market by considering competitor prices and adjusting accordingly to find the optimal ticket price.
 
@@ -60,3 +60,21 @@ and a list of competitor pricing references.
 
 # Testing and Evaluation
 - Rubrics say we need: Comprehensive testing plan executed with thorough evaluation of results
+
+To test our model, we explored various methods such as:
+
+### 1. Unit Testing:
+   - Agent Attributes: Check that each demographic agent (adults, seniors, children) has the correct attributes initialized.
+   - Utility Calculation: Verify that utility calculations for each agent are accurate based on the given weights and attributes.
+
+### 2. Integration Testing:
+   - Market Dynamics: Simulate various market conditions and check if the model reacts appropriately by adjusting ticket prices and demand. Ensure that simulated prices are reasonable.
+
+
+### 3. Load Testing:
+   - Scalability: Test the model's performance under different loads (e.g., varying numbers of agents) to ensure scalability.
+
+### 4. Robustness Testing:
+   - Edge Cases: Test the model with extreme values or edge cases for agent attributes to ensure robustness.
+
+We used these methods to ensure that the results generated from our model is feasible and applicable for various market conditions.
