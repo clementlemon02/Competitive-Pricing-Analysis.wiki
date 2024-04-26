@@ -59,7 +59,6 @@ Following the grid display is a summary of the following:
 and a list of competitor pricing references.
 
 # Testing and Evaluation
-- Rubrics say we need: Comprehensive testing plan executed with thorough evaluation of results
 
 To test our model, we explored various methods such as:
 
