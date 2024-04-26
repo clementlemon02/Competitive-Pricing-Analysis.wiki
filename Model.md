@@ -62,18 +62,18 @@ and a list of competitor pricing references.
 
 To test our model, we explored various methods such as:
 
-### 1. Unit Testing:
+- Unit Testing:
    - Agent Attributes: Check that each demographic agent (adults, seniors, children) has the correct attributes initialized.
    - Utility Calculation: Verify that utility calculations for each agent are accurate based on the given weights and attributes.
 
-### 2. Integration Testing:
+- Integration Testing:
    - Market Dynamics: Simulate various market conditions and check if the model reacts appropriately by adjusting ticket prices and demand. Ensure that simulated prices are reasonable.
 
 
-### 3. Load Testing:
+- Load Testing:
    - Scalability: Test the model's performance under different loads (e.g., varying numbers of agents) to ensure scalability.
 
-### 4. Robustness Testing:
+- Robustness Testing:
    - Edge Cases: Test the model with extreme values or edge cases for agent attributes to ensure robustness.
 
 We used these methods to ensure that the results generated from our model is feasible and applicable for various market conditions.
